@@ -6,7 +6,7 @@ PhD Researcher | Neuromorphic Computing | AI Hardware
 
 **The Brain's Substrate is the Algorithm**
 
-![Research Vision](research-vision.png)
+![Research Vision](The Brain’s Substrate_ Intelligence in Motion.png)
 
 My research explores the intersection of biological
 intelligence, mathematical modeling, learning algorithms,
